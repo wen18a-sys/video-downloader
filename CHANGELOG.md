@@ -6,16 +6,9 @@
 
 ## v3.6.12 — 2026-12-22
 
-**清晰度与选档**
-
-- 修复抖音 4K 档位漏认：档位按实际分辨率排序，设置“最高档”可正确选中 4K。
-- 快手、TikTok、芒果TV 等站点插件的清晰度识别改进：优先使用档位自带分辨率，兼容 2K / 4K / 8K 标签，竖屏按短边计算。
-- 公共分辨率解析支持 `2K/4K/8K`、`1080p60`、`3840x2160`、`1920, 1080` 等写法，并避免把无关数字误认成清晰度。
-- 兼容旧运行时，热更插件在旧版共享解析上仍能识别常见清晰度标签。
-
-**其他**
-
-- 用户手册更新为 v3.6.12。
+- 修复抖音部分视频无法选择最高清晰度的问题。
+- 优化快手、TikTok 等平台的清晰度选择体验。
+- 更新用户使用手册。
 
 ## v3.6.11 — 2026-12-21
 
@@ -81,16 +74,9 @@ This file records user-visible changes in GitHub releases. Installers for each v
 
 ## v3.6.12 — 2026-12-22
 
-**Quality and selection**
-
-- Fixed missing 4K tiers on Douyin: tiers now sort by actual resolution, so "highest quality" selects 4K correctly.
-- Improved quality detection for Kuaishou, TikTok, Mango TV and other site plugins: prefer the tier's own resolution, recognize 2K / 4K / 8K labels, and use the short side for vertical videos.
-- The shared resolution parser now supports forms such as `2K/4K/8K`, `1080p60`, `3840x2160` and `1920, 1080`, without mistaking unrelated numbers for quality.
-- Compatibility with older runtimes: hot-updated plugins still recognize common quality labels on the previous shared parser.
-
-**Other**
-
-- Updated the user manual to v3.6.12.
+- Fixed an issue where some Douyin videos could not select the highest available quality.
+- Improved the quality selection experience on Kuaishou, TikTok and other platforms.
+- Updated the user manual.
 
 ## v3.6.11 — 2026-12-21
 

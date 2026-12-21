@@ -59,7 +59,7 @@ Besides web videos and live streams, it also supports common files such as EXE /
 | 官网下载页 | <https://downvid.cn/download> |
 | 官网首页 | <https://downvid.cn> |
 
-当前版本：**v3.6.12**（2026-12-21）· Windows 10 / 11（64 位）· 安装包约 70 MB
+当前版本：**v3.6.12**（2026-12-22）· Windows 10 / 11（64 位）· 安装包约 70 MB
 
 ## Download
 
@@ -69,7 +69,7 @@ Besides web videos and live streams, it also supports common files such as EXE /
 | Official download page | <https://downvid.cn/download> |
 | Website | <https://downvid.cn> |
 
-Current version: **v3.6.12** (2026-12-21) · Windows 10 / 11 (64-bit) · installer about 70 MB
+Current version: **v3.6.12** (2026-12-22) · Windows 10 / 11 (64-bit) · installer about 70 MB
 
 ### 系统要求
 
@@ -167,10 +167,9 @@ See [Quick start](docs/quick-start.md#english) for details.
 
 ### v3.6.12 — 2026-12-22
 
-- 修复抖音清晰度档位识别：4K 档位现在会按实际分辨率正确显示并参与“最高档”选择，不再只选到 1440P。
-- 改进快手、TikTok、芒果TV 等站点插件的清晰度识别：优先按档位自带分辨率，兼容 2K / 4K / 8K 标签，竖屏按短边计算。
-- 公共分辨率解析支持更多写法（如 `2K/4K/8K`、`1080p60`、`3840x2160`、`1920, 1080`），并避免把无关数字误认成清晰度。
-- 用户手册更新为 v3.6.12。
+- 修复抖音部分视频无法选择最高清晰度的问题。
+- 优化快手、TikTok 等平台的清晰度选择体验。
+- 更新用户使用手册。
 
 完整说明见 [CHANGELOG.md](CHANGELOG.md) 与 [Releases](https://github.com/wen18a-sys/video-downloader/releases)。
 
@@ -178,10 +177,9 @@ See [Quick start](docs/quick-start.md#english) for details.
 
 ### v3.6.12 — 2026-12-22
 
-- Fixed Douyin quality detection: 4K tiers now report their real resolution and take part in "highest quality" selection instead of stopping at 1440P.
-- Improved quality detection for Kuaishou, TikTok, Mango TV and other site plugins: prefer the tier's own resolution, recognize 2K / 4K / 8K labels, and use the short side for vertical videos.
-- The shared resolution parser now handles more forms (`2K/4K/8K`, `1080p60`, `3840x2160`, `1920, 1080`) and avoids mistaking unrelated numbers for quality.
-- Updated the user manual to v3.6.12.
+- Fixed an issue where some Douyin videos could not select the highest available quality.
+- Improved the quality selection experience on Kuaishou, TikTok and other platforms.
+- Updated the user manual.
 
 See [CHANGELOG.md#english](CHANGELOG.md#english) and [Releases](https://github.com/wen18a-sys/video-downloader/releases) for details.
 
