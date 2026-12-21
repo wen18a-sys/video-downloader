@@ -168,7 +168,7 @@ See [Quick start](docs/quick-start.md#english) for details.
 ### v3.6.12 — 2026-12-22
 
 - 修复抖音部分视频无法选择最高清晰度的问题。
-- 优化快手、TikTok 等平台的清晰度选择体验。
+- 优化快手等平台的清晰度选择体验。
 - 更新用户使用手册。
 
 完整说明见 [CHANGELOG.md](CHANGELOG.md) 与 [Releases](https://github.com/wen18a-sys/video-downloader/releases)。
@@ -178,7 +178,7 @@ See [Quick start](docs/quick-start.md#english) for details.
 ### v3.6.12 — 2026-12-22
 
 - Fixed an issue where some Douyin videos could not select the highest available quality.
-- Improved the quality selection experience on Kuaishou, TikTok and other platforms.
+- Improved the quality selection experience on Kuaishou and other platforms.
 - Updated the user manual.
 
 See [CHANGELOG.md#english](CHANGELOG.md#english) and [Releases](https://github.com/wen18a-sys/video-downloader/releases) for details.
