@@ -15,13 +15,19 @@
 
 </div>
 
----
-
 清夜视频下载助手（DownVid）是一款运行在 Windows 上的视频下载工具。你可以通过浏览器扩展把正在浏览的页面一键发送到桌面程序，也可以直接粘贴视频链接；解析后选择清晰度，下载并自动合并为可播放文件。
 
 除了网页视频和直播，它还支持 m3u8 / mp4 / flv 等媒体格式、EXE / RAR / ZIP / AI 模型等常见文件、BT / 磁力链接，以及百度网盘、夸克网盘、迅雷网盘的分享页面下载。
 
 > 本仓库是官方的**安装包发布、使用文档与版本记录**仓库。软件本体为闭源共享软件，**不是开源项目**；可免费试用，完整使用需购买授权。
+
+<a id="english"></a>
+
+DownVid is a Windows video downloader. Use the browser extension to send the page you are viewing to the desktop app with one click, or simply paste a link. Pick a quality, then let DownVid download and merge the file for you.
+
+Besides web videos and live streams, it also supports common files such as EXE / RAR / ZIP / AI models, BT / magnet links, and Baidu Netdisk, Quark Netdisk and Xunlei Netdisk share pages.
+
+> This repository is the official home for **Windows builds, documentation and release notes**. The application itself is closed-source shared software and is **not an open-source project**. It can be tried for free; a license is required for continued use.
 
 ## 功能亮点
 
@@ -34,6 +40,17 @@
 - **稳定下载**：断点续传、自动合并音视频，并支持 SOCKS5 / HTTP / HTTPS 代理。
 - **登录态自动传递**：从扩展发送任务时自动携带当前站点 Cookies，登录后才能访问的内容可直接解析下载。
 
+## Highlights
+
+- **100+ sites** — YouTube, Bilibili, Douyin, Kuaishou, Youku and more. Mobile share links from Douyin / Kuaishou can also be pasted into the desktop app.
+- **One-click browser extension** — sends the page URL, site cookies and parsing information over the local loopback interface (`127.0.0.1`) to the desktop app.
+- **Choose your quality** — pick from the formats available for the video. High resolutions such as 4K / 8K depend on the platform, account and network.
+- **Live recording** — record live streams where supported by the platform.
+- **More than video** — ordinary file downloads, BT / magnet downloads, and Baidu / Quark / Xunlei Netdisk share pages.
+- **Everything included** — required runtimes and tools for downloading and merging media are bundled; no separate Python or FFmpeg installation is needed.
+- **Reliable transfers** — resumable downloads, automatic audio/video merging, and SOCKS5 / HTTP / HTTPS proxy support.
+- **Login passed automatically** — when a task is sent from the extension, the site cookies are handed to the local desktop app for the download.
+
 ## 下载
 
 | 渠道 | 链接 |
@@ -44,6 +61,16 @@
 
 当前版本：**v3.6.11**（2026-12-21）· Windows 10 / 11（64 位）· 安装包约 70 MB
 
+## Download
+
+| Source | Link |
+|---|---|
+| **GitHub Releases** | [Latest release](https://github.com/wen18a-sys/video-downloader/releases/latest) · [All releases](https://github.com/wen18a-sys/video-downloader/releases) |
+| Official download page | <https://downvid.cn/download> |
+| Website | <https://downvid.cn> |
+
+Current version: **v3.6.11** (2026-12-21) · Windows 10 / 11 (64-bit) · installer about 70 MB
+
 ### 系统要求
 
 - Windows 10 或 Windows 11（64 位）
@@ -51,6 +78,14 @@
 - 至少 200 MB 可用磁盘空间（下载文件及临时空间另计）
 - 一键发送功能需要 Chrome 或 Edge；普通下载不需要扩展
 - 能正常访问目标网站的网络环境（受限网络可使用代理）
+
+### System requirements
+
+- Windows 10 or Windows 11 (64-bit)
+- 1 GHz or faster processor, 512 MB RAM or more
+- At least 200 MB of free disk space (space for downloads and temporary files is additional)
+- Chrome or Edge for one-click sending; the extension is not required for manual downloads
+- A network connection that can reach the target site (a proxy can be used when needed)
 
 ### 安装
 
@@ -60,6 +95,15 @@
 4. 按 [浏览器扩展安装指南](docs/browser-extension.md) 加载扩展（Chrome / Edge）。
 
 > 安装包未做商业数字签名，Windows SmartScreen 可能提示“未知发布者”。只要文件来自本仓库 Release 或官网，可选择“更多信息 → 仍要运行”。
+
+### Installation
+
+1. Download the latest `DownVid_Setup_v3.6.11.exe` from [Releases](https://github.com/wen18a-sys/video-downloader/releases) (or from the official download page).
+2. Run the installer and follow the wizard. The default installation folder is `C:\Program Files\downvid`.
+3. Launch DownVid. **Wait 3–5 seconds on the first launch** — the browser-extension folder is created at that point.
+4. Load the extension as described in the [browser extension guide](docs/browser-extension.md#english) (Chrome / Edge).
+
+> The installer is not commercially code-signed, so Windows SmartScreen may show an "Unknown publisher" warning. If the file came from this repository's Releases or the official website, choose "More info → Run anyway".
 
 ### 快速使用
 
@@ -77,121 +121,6 @@
 
 更详细的步骤见 [快速开始](docs/quick-start.md)。
 
-## 文档
-
-| 文档 | 内容 |
-|---|---|
-| [文档中心](docs/README.md) | 所有文档的入口 |
-| [快速开始](docs/quick-start.md) | 安装、首次启动、两种下载方式、卸载 |
-| [浏览器扩展](docs/browser-extension.md) | Chrome / Edge 加载、更新与排查 |
-| [常见问题](docs/faq.md) | 登录、画质、声音、速度、代理、更新、授权等 |
-| [隐私与数据](docs/PRIVACY_POLICY.txt) | 隐私政策（中文，另有 [English](docs/PRIVACY_POLICY_en.txt)） |
-| [第三方组件与许可](docs/third-party-notices.md) | 随包第三方组件、许可证与源码入口 |
-| [更新日志](CHANGELOG.md) | 各版本的主要新增与修复 |
-| [安全策略](SECURITY.md) | 安全问题如何私下报告 |
-
-## 最新更新
-
-### v3.6.11 — 2026-12-21
-
-- 修复正式版 YouTube SABR 备用下载因插件依赖导致的失败；兼容旧运行时，并支持热更新即时生效。
-- 改进去 `yt-dlp` 命名造成的混淆（仅内部重命名，不引入运行时依赖）。
-- 完善开源许可与组件清单，加入 Node.js 与随包 npm 依赖（`licenses/node_pot`）。
-
-完整说明见 [CHANGELOG.md](CHANGELOG.md) 与 [Releases](https://github.com/wen18a-sys/video-downloader/releases)。
-
-## 授权与技术支持
-
-- **软件授权**：免费试用；永久授权为设备绑定，价格与条款以官网购买页 <https://downvid.cn/buy> 为准。
-- **问题反馈**：使用 [Issues](https://github.com/wen18a-sys/video-downloader/issues) 的 bug 模板或功能建议模板。
-- **联系邮箱**：86564346@qq.com
-- **官网**：<https://downvid.cn>
-
-提交 Issue 时请附上：程序版本、Windows 版本、目标站点、操作步骤和（脱敏后的）日志片段。**请勿上传**授权码、机器码、Cookie、订单信息、手机号或其他个人敏感信息。
-
-## 免责声明
-
-本软件是通用下载工具，不托管、不存储、不主动提供任何受版权保护的内容。请仅下载你有权保存的内容，并遵守目标平台的服务条款和所在地法律法规；因使用本软件产生的版权或其他法律责任由使用者自行承担。
-
-本软件与 YouTube、哔哩哔哩、抖音、快手等平台没有隶属或合作关系；相关名称与商标归各自权利人所有。
-
-## 许可证
-
-Copyright © 2026 清夜无眠。保留所有权利。
-
-- 软件许可协议（中文）：[LICENSE.txt](LICENSE.txt) · [English](LICENSE_en.txt)
-- 第三方组件声明：[docs/third-party-notices.md](docs/third-party-notices.md)
-- 完整第三方许可证包：<https://downvid.cn/static/licenses.zip>
-
-本仓库中的文档用于介绍和说明本软件；除非另有说明，文档内容不得视为对软件源代码的授权。
-
----
-
-<a id="english"></a>
-
-<div align="center">
-
-<img src="docs/assets/icon.png" width="96" height="96" alt="DownVid icon">
-
-# DownVid
-
-**A simple, reliable Windows video downloader.**
-
-[![Latest release](https://img.shields.io/github/v/release/wen18a-sys/video-downloader?style=flat-square&label=release)](https://github.com/wen18a-sys/video-downloader/releases/latest)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-2563eb?style=flat-square&logo=windows&logoColor=white)](#system-requirements)
-[![Website](https://img.shields.io/badge/website-downvid.cn-16a34a?style=flat-square&logo=googlechrome&logoColor=white)](https://downvid.cn)
-[![License](https://img.shields.io/badge/license-Custom%20shared%20software-6b7280?style=flat-square)](LICENSE_en.txt)
-
-[English](README.md#english) | [Chinese](README.md) · [Website](https://downvid.cn) · [Download](https://downvid.cn/download) · [Changelog](CHANGELOG.md#english) · [Documentation](docs/README.md#english)
-
-</div>
-
----
-
-DownVid is a Windows video downloader. Use the browser extension to send the page you are viewing to the desktop app with one click, or simply paste a link. Pick a quality, then let DownVid download and merge the file for you.
-
-Besides web videos and live streams, it also supports common files such as EXE / RAR / ZIP / AI models, BT / magnet links, and Baidu Netdisk, Quark Netdisk and Xunlei Netdisk share pages.
-
-> This repository is the official home for **Windows builds, documentation and release notes**. The application itself is closed-source shared software and is **not an open-source project**. It can be tried for free; a license is required for continued use.
-
-## Highlights
-
-- **100+ sites** — YouTube, Bilibili, Douyin, Kuaishou, Youku and more. Mobile share links from Douyin / Kuaishou can also be pasted into the desktop app.
-- **One-click browser extension** — sends the page URL, site cookies and parsing information over the local loopback interface (`127.0.0.1`) to the desktop app.
-- **Choose your quality** — pick from the formats available for the video. High resolutions such as 4K / 8K depend on the platform, account and network.
-- **Live recording** — record live streams where supported by the platform.
-- **More than video** — ordinary file downloads, BT / magnet downloads, and Baidu / Quark / Xunlei Netdisk share pages.
-- **Everything included** — required runtimes and tools for downloading and merging media are bundled; no separate Python or FFmpeg installation is needed.
-- **Reliable transfers** — resumable downloads, automatic audio/video merging, and SOCKS5 / HTTP / HTTPS proxy support.
-- **Login passed automatically** — when a task is sent from the extension, the site cookies are handed to the local desktop app for the download.
-
-## Download
-
-| Source | Link |
-|---|---|
-| **GitHub Releases** | [Latest release](https://github.com/wen18a-sys/video-downloader/releases/latest) · [All releases](https://github.com/wen18a-sys/video-downloader/releases) |
-| Official download page | <https://downvid.cn/download> |
-| Website | <https://downvid.cn> |
-
-Current version: **v3.6.11** (2026-12-21) · Windows 10 / 11 (64-bit) · installer about 70 MB
-
-### System requirements
-
-- Windows 10 or Windows 11 (64-bit)
-- 1 GHz or faster processor, 512 MB RAM or more
-- At least 200 MB of free disk space (space for downloads and temporary files is additional)
-- Chrome or Edge for one-click sending; the extension is not required for manual downloads
-- A network connection that can reach the target site (a proxy can be used when needed)
-
-### Installation
-
-1. Download the latest `DownVid_Setup_v3.6.11.exe` from [Releases](https://github.com/wen18a-sys/video-downloader/releases) (or from the official download page).
-2. Run the installer and follow the wizard. The default installation folder is `C:\Program Files\downvid`.
-3. Launch DownVid. **Wait 3–5 seconds on the first launch** — the browser-extension folder is created at that point.
-4. Load the extension as described in the [browser extension guide](docs/browser-extension.md#english) (Chrome / Edge).
-
-> The installer is not commercially code-signed, so Windows SmartScreen may show an "Unknown publisher" warning. If the file came from this repository's Releases or the official website, choose "More info → Run anyway".
-
 ### Quick start
 
 **Browser extension (recommended)**
@@ -208,6 +137,19 @@ Current version: **v3.6.11** (2026-12-21) · Windows 10 / 11 (64-bit) · install
 
 See [Quick start](docs/quick-start.md#english) for details.
 
+## 文档
+
+| 文档 | 内容 |
+|---|---|
+| [文档中心](docs/README.md) | 所有文档的入口 |
+| [快速开始](docs/quick-start.md) | 安装、首次启动、两种下载方式、卸载 |
+| [浏览器扩展](docs/browser-extension.md) | Chrome / Edge 加载、更新与排查 |
+| [常见问题](docs/faq.md) | 登录、画质、声音、速度、代理、更新、授权等 |
+| [隐私与数据](docs/PRIVACY_POLICY.txt) | 隐私政策（中文，另有 [English](docs/PRIVACY_POLICY_en.txt)） |
+| [第三方组件与许可](docs/third-party-notices.md) | 随包第三方组件、许可证与源码入口 |
+| [更新日志](CHANGELOG.md) | 各版本的主要新增与修复 |
+| [安全策略](SECURITY.md) | 安全问题如何私下报告 |
+
 ## Documentation
 
 | Document | Contents |
@@ -221,6 +163,16 @@ See [Quick start](docs/quick-start.md#english) for details.
 | [Changelog](CHANGELOG.md#english) | Main additions and fixes by release |
 | [Security policy](SECURITY.md#english) | How to report security issues privately |
 
+## 最新更新
+
+### v3.6.11 — 2026-12-21
+
+- 修复正式版 YouTube SABR 备用下载因插件依赖导致的失败；兼容旧运行时，并支持热更新即时生效。
+- 改进去 `yt-dlp` 命名造成的混淆（仅内部重命名，不引入运行时依赖）。
+- 完善开源许可与组件清单，加入 Node.js 与随包 npm 依赖（`licenses/node_pot`）。
+
+完整说明见 [CHANGELOG.md](CHANGELOG.md) 与 [Releases](https://github.com/wen18a-sys/video-downloader/releases)。
+
 ## Latest release
 
 ### v3.6.11 — 2026-12-21
@@ -231,6 +183,15 @@ See [Quick start](docs/quick-start.md#english) for details.
 
 See [CHANGELOG.md#english](CHANGELOG.md#english) and [Releases](https://github.com/wen18a-sys/video-downloader/releases) for details.
 
+## 授权与技术支持
+
+- **软件授权**：免费试用；永久授权为设备绑定，价格与条款以官网购买页 <https://downvid.cn/buy> 为准。
+- **问题反馈**：使用 [Issues](https://github.com/wen18a-sys/video-downloader/issues) 的 bug 模板或功能建议模板。
+- **联系邮箱**：86564346@qq.com
+- **官网**：<https://downvid.cn>
+
+提交 Issue 时请附上：程序版本、Windows 版本、目标站点、操作步骤和（脱敏后的）日志片段。**请勿上传**授权码、机器码、Cookie、订单信息、手机号或其他个人敏感信息。
+
 ## Licensing and support
 
 - **License**: free trial; lifetime licenses are bound to a device. See <https://downvid.cn/buy> for current terms and pricing.
@@ -240,11 +201,27 @@ See [CHANGELOG.md#english](CHANGELOG.md#english) and [Releases](https://github.c
 
 When opening an issue, include the app version, Windows version, target site, steps to reproduce and a redacted log excerpt. **Never post** license keys, machine codes, cookies, order details, phone numbers or other personal information.
 
+## 免责声明
+
+本软件是通用下载工具，不托管、不存储、不主动提供任何受版权保护的内容。请仅下载你有权保存的内容，并遵守目标平台的服务条款和所在地法律法规；因使用本软件产生的版权或其他法律责任由使用者自行承担。
+
+本软件与 YouTube、哔哩哔哩、抖音、快手等平台没有隶属或合作关系；相关名称与商标归各自权利人所有。
+
 ## Disclaimer
 
 DownVid is a general-purpose download tool. It does not host, store or provide copyrighted content. Only download content you are allowed to save, and comply with each platform's terms of service and your local laws. You are responsible for how you use the software.
 
 DownVid is not affiliated with YouTube, Bilibili, Douyin, Kuaishou or any other platform; all names and trademarks belong to their respective owners.
+
+## 许可证
+
+Copyright © 2026 清夜无眠。保留所有权利。
+
+- 软件许可协议（中文）：[LICENSE.txt](LICENSE.txt) · [English](LICENSE_en.txt)
+- 第三方组件声明：[docs/third-party-notices.md](docs/third-party-notices.md)
+- 完整第三方许可证包：<https://downvid.cn/static/licenses.zip>
+
+本仓库中的文档用于介绍和说明本软件；除非另有说明，文档内容不得视为对软件源代码的授权。
 
 ## License
 
@@ -255,4 +232,3 @@ Copyright © 2026 Qingye Wumian. All rights reserved.
 - Complete third-party license bundle: <https://downvid.cn/static/licenses.zip>
 
 The documentation in this repository describes the software; unless stated otherwise it does not grant any license to the software's source code.
-
