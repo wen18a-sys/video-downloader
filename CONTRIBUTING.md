@@ -1,5 +1,7 @@
 # 贡献指南
 
+> 简体中文 | [English](CONTRIBUTING.en.md)
+
 感谢你愿意帮助改进清夜视频下载助手（DownVid）！
 
 ## 本仓库的定位

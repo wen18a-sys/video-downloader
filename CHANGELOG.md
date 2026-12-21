@@ -1,5 +1,7 @@
 # 更新日志
 
+> 简体中文 | [English](CHANGELOG.en.md)
+
 本文件记录 GitHub 发布版本的用户可见变更；每个版本的安装包见 [Releases](https://github.com/wen18a-sys/video-downloader/releases)。
 
 ## v3.6.11 — 2026-12-21

@@ -1,5 +1,7 @@
 # 文档中心
 
+> 简体中文 | [English](README.en.md)
+
 清夜视频下载助手（DownVid）的用户文档。
 
 | 文档 | 内容 |

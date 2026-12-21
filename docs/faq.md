@@ -1,5 +1,7 @@
 # 常见问题
 
+> 简体中文 | [English](faq.en.md)
+
 ## 安装与运行
 
 ### Windows 提示“未知发布者”或 SmartScreen 拦截

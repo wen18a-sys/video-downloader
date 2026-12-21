@@ -11,7 +11,7 @@
 [![Website](https://img.shields.io/badge/website-downvid.cn-16a34a?style=flat-square&logo=googlechrome&logoColor=white)](https://downvid.cn)
 [![License](https://img.shields.io/badge/license-Custom%20shared%20software-6b7280?style=flat-square)](LICENSE_en.txt)
 
-[English](README.en.md) | [简体中文](README.md) · [Website](https://downvid.cn) · [Download](https://downvid.cn/download) · [Changelog](CHANGELOG.md) · [Documentation](docs/README.md)
+[English](README.en.md) | [简体中文](README.md) · [Website](https://downvid.cn) · [Download](https://downvid.cn/download) · [Changelog](CHANGELOG.en.md) · [Documentation](docs/README.en.md)
 
 </div>
 
@@ -57,7 +57,7 @@ Current version: **v3.6.11** (2026-12-21) · Windows 10 / 11 (64-bit) · install
 1. Download the latest `DownVid_Setup_v3.6.11.exe` from [Releases](https://github.com/wen18a-sys/video-downloader/releases) (or from the official download page).
 2. Run the installer and follow the wizard. The default installation folder is `C:\Program Files\downvid`.
 3. Launch DownVid. **Wait 3–5 seconds on the first launch** — the browser-extension folder is created at that point.
-4. Load the extension as described in the [browser extension guide](docs/browser-extension.md) (Chrome / Edge).
+4. Load the extension as described in the [browser extension guide](docs/browser-extension.en.md) (Chrome / Edge).
 
 > The installer is not commercially code-signed, so Windows SmartScreen may show an "Unknown publisher" warning. If the file came from this repository's Releases or the official website, choose "More info → Run anyway".
 
@@ -75,20 +75,20 @@ Current version: **v3.6.11** (2026-12-21) · Windows 10 / 11 (64-bit) · install
 2. After parsing, choose an available quality or format.
 3. Choose a destination folder and click "Start download".
 
-See [Quick start](docs/quick-start.md) for details.
+See [Quick start](docs/quick-start.en.md) for details.
 
 ## Documentation
 
 | Document | Contents |
 |---|---|
-| [Documentation index](docs/README.md) | Entry point for all documents |
-| [Quick start](docs/quick-start.md) | Installation, first launch, both download methods, uninstall |
-| [Browser extension](docs/browser-extension.md) | Chrome / Edge loading, updating and troubleshooting |
-| [FAQ](docs/faq.md) | Sign-in, quality, audio, speed, proxy, updates, licensing |
+| [Documentation index](docs/README.en.md) | Entry point for all documents |
+| [Quick start](docs/quick-start.en.md) | Installation, first launch, both download methods, uninstall |
+| [Browser extension](docs/browser-extension.en.md) | Chrome / Edge loading, updating and troubleshooting |
+| [FAQ](docs/faq.en.md) | Sign-in, quality, audio, speed, proxy, updates, licensing |
 | Privacy | [中文](docs/PRIVACY_POLICY.txt) · [English](docs/PRIVACY_POLICY_en.txt) |
-| [Third-party components](docs/third-party-notices.md) | Bundled third-party components, licenses and source links |
-| [Changelog](CHANGELOG.md) | Main additions and fixes by release |
-| [Security policy](SECURITY.md) | How to report security issues privately |
+| [Third-party components](docs/third-party-notices.en.md) | Bundled third-party components, licenses and source links |
+| [Changelog](CHANGELOG.en.md) | Main additions and fixes by release |
+| [Security policy](SECURITY.en.md) | How to report security issues privately |
 
 ## Latest release
 
@@ -98,7 +98,7 @@ See [Quick start](docs/quick-start.md) for details.
 - Improved naming around yt-dlp-derived helpers (internal rename only; no runtime dependency).
 - Updated the open-source license bundle with Node.js and its bundled npm dependencies (`licenses/node_pot`).
 
-See [CHANGELOG.md](CHANGELOG.md) and [Releases](https://github.com/wen18a-sys/video-downloader/releases) for details.
+See [CHANGELOG.en.md](CHANGELOG.en.md) and [Releases](https://github.com/wen18a-sys/video-downloader/releases) for details.
 
 ## Licensing and support
 
@@ -120,7 +120,7 @@ DownVid is not affiliated with YouTube, Bilibili, Douyin, Kuaishou or any other 
 Copyright © 2026 清夜无眠. All rights reserved.
 
 - Software license: [English](LICENSE_en.txt) · [简体中文](LICENSE.txt)
-- Third-party notices: [docs/third-party-notices.md](docs/third-party-notices.md)
+- Third-party notices: [docs/third-party-notices.en.md](docs/third-party-notices.en.md)
 - Complete third-party license bundle: <https://downvid.cn/static/licenses.zip>
 
 The documentation in this repository describes the software; unless stated otherwise it does not grant any license to the software's source code.

@@ -1,5 +1,7 @@
 # 支持与反馈
 
+> 简体中文 | [English](SUPPORT.en.md)
+
 ## 先看文档
 
 - [快速开始](docs/quick-start.md)

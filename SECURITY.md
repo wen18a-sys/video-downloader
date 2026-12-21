@@ -1,5 +1,7 @@
 # 安全策略
 
+> 简体中文 | [English](SECURITY.en.md)
+
 ## 支持的版本
 
 我们只为**最新发布版本**提供安全修复。请使用 [Releases](https://github.com/wen18a-sys/video-downloader/releases/latest) 中的最新安装包。

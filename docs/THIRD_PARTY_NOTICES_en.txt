@@ -1,0 +1,89 @@
+DownVid v3.6.11 - Third-Party Software Notices
+=============================================
+
+This product calls or distributes the following third-party software, either standalone or
+bundled with the installer. Copyright in each component belongs to its authors, and each is
+governed by its own license; the software license agreement of this product does not
+replace those open-source licenses.
+This document is the notice and index for English-speaking users. The license texts keep
+the official wording provided by their publishers; where a translation is also provided,
+the translation is for understanding only, and in case of ambiguity the official original
+text of the respective license prevails.
+
+1. Python 3.12.9 runtime (python312.dll, python3.dll, base_library.zip and extension modules)
+   Project: https://www.python.org/
+   License: Python Software Foundation License.
+   What ships is the embedded CPython runtime; the full Python distribution and installer
+   are not bundled.
+
+2. china-operator-ip (China ISP IP address lists)
+   Project: https://github.com/gaoyifan/china-operator-ip
+   Copyright: Copyright (c) 2017 Yifan Gao
+   License: MIT. The pre-generated CIDR lists are updated daily from the project's
+   ip-lists branch.
+
+3. ip2region database and Python query code
+   Project: https://github.com/lionsoul2014/ip2region
+   License: Apache License 2.0.
+
+4. pystray 0.19.5
+   Project: https://github.com/moses-palmer/pystray
+   License: GNU Lesser General Public License v3.0.
+   Bundled in tools\python-packages, with the license metadata from the pystray
+   distribution retained.
+
+5. Pillow 12.3.0
+   Project: https://python-pillow.org/
+   License: HPND License.
+   Bundled in tools\python-packages, with the license metadata from the Pillow
+   distribution retained.
+
+6. QuickJS 2024-01-13 (DownVid JS runtime, downvid_js.exe)
+   Project: https://bellard.org/quickjs/
+   License: MIT. Built from source and embedded in tools\native_js\downvid_js.exe to run the
+   JS signing scripts required by some sites.
+   The engine source is archived in the repository, not shipped in the installer.
+
+7. meriyah 6.1.4
+   Project: https://github.com/meriyah/meriyah
+   License: ISC. Distributed with the package to parse the JavaScript source used by
+   signing scripts. Version pinned; integrity is checked at build time.
+
+8. astring 1.9.0
+   Project: https://github.com/davidbonnet/astring
+   License: MIT. The generator implementation is built in (original copyright notice
+   retained) to turn the parsed syntax tree back into code.
+
+9. libtorrent 2.1.1 (magnet-link downloads)
+   Project: https://github.com/arvidn/libtorrent
+   License: BSD 3-Clause. Imported on demand for magnet tasks; when the component is
+   absent, magnet downloads are unavailable and other download methods are unaffected.
+
+10. Microsoft Visual C++ runtime (MSVCP140.dll, VCRUNTIME140.dll, VCRUNTIME140_1.dll, ucrtbase.dll)
+    Project: https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist
+    Copyright Microsoft Corporation. Distributed under the Microsoft redistributable terms
+    to load the embedded runtime.
+
+11. Other bundled Python dependencies
+    PySocks, six, brotli, curl_cffi and others ship as wheels or single files; see
+    licenses\PYTHON_WHEELS.csv and licenses\python-wheels for versions, declared licenses
+    and bundled license files.
+
+12. Node.js 22.23.4 runtime and bundled npm dependencies (YouTube poToken minting, tools\node_pot)
+    Project: https://nodejs.org/
+    License: MIT (official Node.js LICENSE, including the bundled third-party component notices).
+    The bundled Node.js runtime runs mint_pot.js to mint YouTube poTokens; the npm dependency
+    tree has 30 packages (jsdom 31.3.0, bgutils-js 4.0.3 and others; MIT / ISC / BSD-2-Clause /
+    BSD-3-Clause / Apache-2.0 / BlueOak-1.0.0). Versions, declared licenses and license texts are
+    in licenses\node_pot\ (LICENSE-node.txt, PACKAGES.csv and each package folder; two packages
+    shipped without a license file and their upstream texts were added).
+
+The license texts are kept in the licenses folder of the installation directory. For the
+versions, declared licenses, and bundled license files of the Python offline dependencies,
+see licenses\PYTHON_WHEELS.csv.
+
+DRM component notice:
+- This distribution does not include pywidevine and does not provide DRM decryption,
+  license key extraction, or protected-content decryption components.
+- Users must still comply with content copyrights, platform terms of service, and the laws
+  and regulations of their location.
