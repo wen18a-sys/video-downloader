@@ -59,7 +59,7 @@ Besides web videos and live streams, it also supports common files such as EXE /
 | 官网下载页 | <https://downvid.cn/download> |
 | 官网首页 | <https://downvid.cn> |
 
-当前版本：**v3.6.11**（2026-12-21）· Windows 10 / 11（64 位）· 安装包约 70 MB
+当前版本：**v3.6.12**（2026-12-21）· Windows 10 / 11（64 位）· 安装包约 70 MB
 
 ## Download
 
@@ -69,7 +69,7 @@ Besides web videos and live streams, it also supports common files such as EXE /
 | Official download page | <https://downvid.cn/download> |
 | Website | <https://downvid.cn> |
 
-Current version: **v3.6.11** (2026-12-21) · Windows 10 / 11 (64-bit) · installer about 70 MB
+Current version: **v3.6.12** (2026-12-21) · Windows 10 / 11 (64-bit) · installer about 70 MB
 
 ### 系统要求
 
@@ -89,7 +89,7 @@ Current version: **v3.6.11** (2026-12-21) · Windows 10 / 11 (64-bit) · install
 
 ### 安装
 
-1. 从 [Releases](https://github.com/wen18a-sys/video-downloader/releases) 下载最新的 `DownVid_Setup_v3.6.11.exe`（或从官网下载页获取）。
+1. 从 [Releases](https://github.com/wen18a-sys/video-downloader/releases) 下载最新的 `DownVid_Setup_v3.6.12.exe`（或从官网下载页获取）。
 2. 双击运行安装包，按安装向导完成安装；默认安装目录为 `C:\Program Files\downvid`。
 3. 安装后启动程序。**首次启动需等待约 3–5 秒**，此时才会生成浏览器扩展目录。
 4. 按 [浏览器扩展安装指南](docs/browser-extension.md) 加载扩展（Chrome / Edge）。
@@ -98,7 +98,7 @@ Current version: **v3.6.11** (2026-12-21) · Windows 10 / 11 (64-bit) · install
 
 ### Installation
 
-1. Download the latest `DownVid_Setup_v3.6.11.exe` from [Releases](https://github.com/wen18a-sys/video-downloader/releases) (or from the official download page).
+1. Download the latest `DownVid_Setup_v3.6.12.exe` from [Releases](https://github.com/wen18a-sys/video-downloader/releases) (or from the official download page).
 2. Run the installer and follow the wizard. The default installation folder is `C:\Program Files\downvid`.
 3. Launch DownVid. **Wait 3–5 seconds on the first launch** — the browser-extension folder is created at that point.
 4. Load the extension as described in the [browser extension guide](docs/browser-extension.md#english) (Chrome / Edge).
@@ -165,21 +165,23 @@ See [Quick start](docs/quick-start.md#english) for details.
 
 ## 最新更新
 
-### v3.6.11 — 2026-12-21
+### v3.6.12 — 2026-12-22
 
-- 修复正式版 YouTube SABR 备用下载因插件依赖导致的失败；兼容旧运行时，并支持热更新即时生效。
-- 改进去 `yt-dlp` 命名造成的混淆（仅内部重命名，不引入运行时依赖）。
-- 完善开源许可与组件清单，加入 Node.js 与随包 npm 依赖（`licenses/node_pot`）。
+- 修复抖音清晰度档位识别：4K 档位现在会按实际分辨率正确显示并参与“最高档”选择，不再只选到 1440P。
+- 改进快手、TikTok、芒果TV 等站点插件的清晰度识别：优先按档位自带分辨率，兼容 2K / 4K / 8K 标签，竖屏按短边计算。
+- 公共分辨率解析支持更多写法（如 `2K/4K/8K`、`1080p60`、`3840x2160`、`1920, 1080`），并避免把无关数字误认成清晰度。
+- 用户手册更新为 v3.6.12。
 
 完整说明见 [CHANGELOG.md](CHANGELOG.md) 与 [Releases](https://github.com/wen18a-sys/video-downloader/releases)。
 
 ## Latest release
 
-### v3.6.11 — 2026-12-21
+### v3.6.12 — 2026-12-22
 
-- Fixed YouTube SABR fallback downloads in the release build; compatible with older runtimes and hot updates now take effect immediately.
-- Improved naming around yt-dlp-derived helpers (internal rename only; no runtime dependency).
-- Updated the open-source license bundle with Node.js and its bundled npm dependencies (`licenses/node_pot`).
+- Fixed Douyin quality detection: 4K tiers now report their real resolution and take part in "highest quality" selection instead of stopping at 1440P.
+- Improved quality detection for Kuaishou, TikTok, Mango TV and other site plugins: prefer the tier's own resolution, recognize 2K / 4K / 8K labels, and use the short side for vertical videos.
+- The shared resolution parser now handles more forms (`2K/4K/8K`, `1080p60`, `3840x2160`, `1920, 1080`) and avoids mistaking unrelated numbers for quality.
+- Updated the user manual to v3.6.12.
 
 See [CHANGELOG.md#english](CHANGELOG.md#english) and [Releases](https://github.com/wen18a-sys/video-downloader/releases) for details.
 

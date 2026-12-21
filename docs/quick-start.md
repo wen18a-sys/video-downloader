@@ -20,11 +20,11 @@
 - GitHub Releases：<https://github.com/wen18a-sys/video-downloader/releases>
 - 官网下载页：<https://downvid.cn/download>
 
-当前发布版本为 **v3.6.11**，文件名为 `DownVid_Setup_v3.6.11.exe`。Release 说明中会列出安装包大小与 SHA-256。
+当前发布版本为 **v3.6.12**，文件名为 `DownVid_Setup_v3.6.12.exe`。Release 说明中会列出安装包大小与 SHA-256。
 
 ### 运行安装程序
 
-1. 双击 `DownVid_Setup_v3.6.11.exe`。
+1. 双击 `DownVid_Setup_v3.6.12.exe`。
 2. 按安装向导操作；默认安装目录是 `C:\Program Files\downvid`。
 3. 安装完成后，从桌面快捷方式启动程序。
 
@@ -155,11 +155,11 @@ Use either official source:
 - GitHub Releases: <https://github.com/wen18a-sys/video-downloader/releases>
 - Official download page: <https://downvid.cn/download>
 
-The current release is **v3.6.11**, named `DownVid_Setup_v3.6.11.exe`. The Release notes list the installer size and SHA-256.
+The current release is **v3.6.12**, named `DownVid_Setup_v3.6.12.exe`. The Release notes list the installer size and SHA-256.
 
 ### Run the installer
 
-1. Double-click `DownVid_Setup_v3.6.11.exe`.
+1. Double-click `DownVid_Setup_v3.6.12.exe`.
 2. Follow the setup wizard. The default installation folder is `C:\Program Files\downvid`.
 3. After installation, launch the app from the desktop shortcut.
 
