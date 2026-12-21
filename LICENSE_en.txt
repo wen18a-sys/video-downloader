@@ -1,0 +1,132 @@
+DownVid v3.6.11 - Software License
+
+Copyright (C) 2026 Qingye Wumian
+
+Important notice
+Please read carefully and fully understand the clauses of this agreement regarding
+licensing and trial, device binding, data processing, disclaimers, service changes and
+termination of license. A perpetual license means that the licensed software may be used
+over the long term within the scope agreed in this agreement; if the author later provides
+compatible updates, users may obtain them under the maintenance policy announced at that
+time, but a perpetual license does not constitute a commitment to perpetual updates,
+perpetual maintenance, or the perpetual availability of third-party services. A license is
+bound to the device of purchase; changing devices requires a new purchase.
+
+1. Scope of License
+This software is shareware. Subject to this agreement, you may:
+  use the trial version free of charge
+  freely distribute the complete, unmodified version of this software
+  use this software for personal purposes
+
+You may not:
+  sell this software or use it for commercial profit without authorization
+  reverse engineer, decompile, crack, or circumvent the license verification mechanism
+  remove or modify copyright notices or trademark identifiers
+  use this software for any unlawful purpose
+
+2. Copyright and Content Responsibility
+This software is a general-purpose download tool. It does not host, store, or actively
+provide any copyrighted content. Users are responsible for ensuring that the content they
+download does not infringe the intellectual property rights of third parties. Any copyright
+dispute or legal consequence arising from a user's downloading activity is borne solely by
+the user. The author assumes no joint or secondary liability.
+
+3. Third-Party Tools
+This software integrates the following open-source or third-party tools:
+QuickJS (script runtime)
+Python-related runtime dependencies
+All rights to the above tools belong to their respective authors, and the author of this
+software makes no warranty as to their functionality, security, or reliability. Use of
+these tools is subject to their respective open-source licenses.
+The versions, project addresses, and license details of third-party software are described
+in THIRD_PARTY_NOTICES_en.txt. Where a third-party license conflicts with this agreement,
+the license of that third-party software prevails for that software.
+The restrictions in this agreement on reverse engineering, modification, copying, and
+redistribution do not apply to software components provided under third-party open-source
+licenses in accordance with the law; those components are governed by their own licenses.
+
+4. Proxy and Network Services
+The proxy feature of this software requires the user to set up or purchase a SOCKS5 proxy
+service. The author does not provide proxy services and assumes no responsibility for the
+availability, security, or legality of any proxy service used by the user. Users of proxy
+services must comply with the laws and regulations of their location and with the terms of
+use of the proxy provider.
+
+5. Platform Compliance
+This software may be used to download content from various video platforms, but users must
+comply with the terms of service (ToS) of those platforms and with the laws and regulations
+of their location. Some platforms prohibit or restrict downloading. Users should verify
+compliance before downloading. The author neither encourages nor supports any use that
+violates platform terms.
+
+6. Licensing and Trial
+This software uses an online server-side license verification mechanism. The trial period
+is managed by the server; deleting any local file cannot reset the trial period. When the
+trial period ends, users may purchase a perpetual license to continue using the software.
+The license is restored automatically after a system reinstall. A license is bound to a
+device (based on a hardware fingerprint); changing devices requires a new purchase.
+
+7. Privacy and Data
+During license verification, this software sends a machine code (an irreversible hash based
+on the MAC address, CPU serial number, and disk serial number) to the license server, and
+the server may also record the activation time and the IP address of the activation
+request. When the user actively sends a download task with the browser extension, the
+extension reads the current site's cookies, the page address, and media addresses on the
+local machine, passes them to the desktop program through the 127.0.0.1 loopback
+interface, and may briefly save a cookie file in the system temporary directory, solely to
+complete that download; the desktop program attempts to delete that temporary file when a
+new task starts, when a task ends, or on exit. The above cookies, page addresses, download
+addresses, download history, and downloaded files are not sent to the license or payment
+servers of this software. For the detailed processing rules, retention periods, and user
+rights, see PRIVACY_POLICY_en.txt supplied with the software.
+
+By clicking "I accept" on the license page in the installer, you also consent to the
+collection and batched upload of anonymized error diagnostics: time, source host, media
+host, plugin
+identifier, processing stage, error code, network route (direct/proxy), an irreversible
+hash of the URL, and OS version. Complete URLs or query strings, cookies, license keys,
+file paths, file names/titles, and downloaded content are not included. Reports are
+uploaded in batches of about 20 records, or when the oldest record is older than 6 hours,
+to https://downvid.cn and are used only to fix site parsing and download compatibility.
+You may withdraw consent by deleting the registry value
+HKCU\Software\DownVid\ErrorReportConsent; after that no further uploads occur, and local
+diagnostic records can be removed by deleting the software logs.
+
+8. Disclaimer of Warranty
+This software is provided "as is", without warranty of any kind, express or implied,
+including but not limited to the warranties of merchantability, fitness for a particular
+purpose, and non-infringement. In no event shall the author be liable for any direct,
+indirect, incidental, special, or consequential damages (including but not limited to loss
+of data, business interruption, or loss of profit) arising from the use of or inability to
+use this software, even if the author has been advised of the possibility of such damages.
+
+9. Force Majeure and Service Changes
+This software may suffer partial failure or service interruption due to force majeure
+(including but not limited to natural disasters, network attacks, changes to third-party
+services, adjustments to laws and regulations, and upgraded anti-scraping measures of
+platforms). The author does not guarantee the continuity of software functions but will
+make reasonable efforts to provide updates and maintenance.
+
+10. Termination
+If a user violates any clause of this agreement, the author has the right to terminate the
+license, and license fees already paid are non-refundable, except where mandatory
+provisions of applicable law or a separate agreement between the parties provide
+otherwise. Users may terminate this agreement by stopping use of and deleting this
+software.
+
+11. Language of This Agreement
+The Simplified Chinese text of this agreement is the official version. If English or other
+language translations are provided in the future, the translations are for ease of
+understanding only; in case of inconsistency between language versions, the Simplified
+Chinese text prevails, except where mandatory provisions of applicable law provide
+otherwise.
+
+Selecting "I accept the agreement" in the setup wizard and continuing the installation, or
+using this software, means that you have read, understood, and agreed to all of the terms
+above.
+If you do not agree, please stop using and delete this software immediately.
+
+Contact:
+Author: Qingye Wumian
+Email: 86564346@qq.com
+Website: https://downvid.cn

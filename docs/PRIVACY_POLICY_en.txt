@@ -1,0 +1,139 @@
+DownVid v3.6.11 - Privacy Policy
+Effective date: August 5, 2026
+
+This policy explains how DownVid (the "Software") handles information during licensing,
+purchase, and downloading. Software provider: Qingye Wumian; contact email:
+86564346@qq.com; website: https://downvid.cn.
+
+1. Information We Process and Why
+
+1.1 Device licensing information
+To provide the trial, activation, device binding, and license status verification, the
+Software reads the MAC address, CPU serial number, and disk serial number on the local
+machine, generates a machine code in the form of an irreversible hash, and sends the
+machine code, license key, and the necessary license request information to the license
+server. The server also records the activation time and the IP address of the activation
+request, for license management, security auditing, and prevention of license abuse.
+
+The original MAC address, CPU serial number, and disk serial number are not sent to the
+license server. The machine code and license records are kept for as long as necessary
+while the license is valid and for after-sales support, dispute handling, and security
+auditing; they are deleted or anonymised once the relevant legal obligations expire and
+they are no longer needed.
+
+1.2 Purchase and order information
+When a user purchases a license, the website processes the order number, product name,
+amount, order status, payment time, license key, and any email address the user
+voluntarily provides. Payments are processed by the third-party payment provider shown on
+the page, which processes the information needed to complete the payment under its own
+rules. The Software's servers do not store users' bank card numbers or payment account
+passwords. Order information is kept for the period necessary for the transaction,
+after-sales support, tax and accounting, and dispute handling.
+
+1.3 Browser extension, cookies, and download information
+When a user actively sends a download task with the browser extension, the extension reads
+the current tab address, page title, current site cookies, and detected media addresses,
+and sends them to the desktop program through the local loopback address
+http://127.0.0.1:5000, solely for the parsing and download initiated by the user.
+
+Cookies may be written to a temporary file in the operating system's temporary directory
+and passed to the download tool running on the local machine. The desktop program attempts
+to delete that temporary file when a new task starts, when a task ends, or on exit. The
+above cookies, page addresses, download addresses, download history, and downloaded files
+are not sent to the license or payment servers of this software.
+
+The extension requires the cookies, tabs, activeTab, webRequest, downloads, storage,
+contextMenus, scripting, notifications, sidePanel, and <all_urls> permissions in order to
+detect media on the current page, obtain cookies, send tasks, and interact with downloads.
+The extension does not use these permissions for advertising profiling or for selling
+personal information. Users may disable or uninstall the extension; without the extension,
+links can still be entered manually into the desktop program, although some sites that
+require a signed-in state may not be downloadable.
+
+1.4 Local configuration and logs
+The Software stores the download directory, interface settings, proxy settings, and other
+configuration on the local machine. Diagnostic logs may contain timestamps, error
+categories, and download phases, but release builds do not record cookie contents, full
+execution commands, or license keys. Users can clear this local information by deleting
+the software's configuration and log files.
+
+1.5 Network access logs
+The servers of the website and of the license interface may automatically record access
+times, request paths, response statuses, IP addresses, and necessary security logs, in
+order to protect service security, troubleshoot faults, and defend against attacks. Logs
+are kept only for the period necessary for security operations and legal obligations.
+
+1.6 Error diagnostics (uploaded in batches after installer consent)
+If you click "I accept" on the installer's license page, the Software collects anonymised
+runtime errors and uploads them in batches to fix site parsing, API changes, and download
+compatibility. The fields are limited to: timestamp, source host, media host, plugin identifier,
+processing stage, error code, network route (direct/proxy), an irreversible hash of the
+URL, and OS version. Complete URLs or query strings, cookies, license keys, file paths,
+file names/titles, downloaded content, and page bodies are not uploaded.
+
+Local records are stored in ~/.video_downloader/logs/failures.jsonl, capped at 500
+records or about 256 KB; the pending queue is capped at 200 records. About 20 records, or
+the oldest record being older than 6 hours, trigger one batched POST to
+https://downvid.cn/api/client_report. Failed uploads are retained and retried after 6
+hours and never block downloads. Without consent, records remain local and no network
+upload occurs.
+
+You may withdraw consent by deleting the registry value
+HKCU\Software\DownVid\ErrorReportConsent; no further uploads occur afterwards. Delete
+~/.video_downloader/logs to remove local diagnostic records.
+
+2. Legal Basis and Data Minimisation
+
+We process the information described above only to provide the software functions the user
+actively requests, to perform the software license and transaction contract, to protect
+network and transaction security, and to fulfil legal obligations, and we limit the scope
+of processing to what is necessary to achieve those purposes. Where consent is required by
+law, we obtain it after the user has been fully informed; if the purpose, method, or
+categories of information change materially, we will provide new notice or obtain new
+consent as required by law.
+
+3. Sharing, Processing on Our Behalf, and Cross-Border Transfer
+
+We do not sell, publish, or provide users' personal information to third parties, except
+where necessary to complete a payment, where required by supervisory or judicial
+authorities under the law, or where necessary to protect the lawful rights and interests
+of users or others. Service providers acting on our behalf, such as payment and server
+hosting providers, process information only to the extent necessary to provide the
+relevant service.
+
+As of the effective date of this policy, we do not actively transfer information
+processed for licensing, orders, or the extension outside of China. If cross-border
+processing occurs in the future, we will provide separate notice and complete the
+applicable compliance procedures as required by law.
+
+4. Security Measures
+
+We protect server information with measures such as access control, transmission
+encryption, least privilege, log auditing, key isolation, and regular backups. Users
+should keep their license keys safe and avoid providing cookie files that contain
+signed-in sessions to others. No internet service is absolutely secure; if information is
+leaked, altered, or lost, or if such an event is likely, we will take remedial measures
+and fulfil our notification obligations as required by law.
+
+5. Your Rights
+
+Users may contact 86564346@qq.com to inquire about, correct, copy, or request deletion of
+their personal information, to withdraw consent-based processing, or to close an account
+that is no longer used. To protect account and license security, we may first verify the
+relationship between the requester and the relevant order or license. Withdrawal of
+consent does not affect the lawfulness of processing carried out before the withdrawal; if
+a deletion request conflicts with a statutory retention obligation, we will stop
+unnecessary processing during the retention period.
+
+6. Minors
+
+This software does not primarily target minors under the age of fourteen. Minors should
+use this software and purchase services under the guidance of a guardian. If you find that
+information about a minor under fourteen has been processed without the guardian's
+consent, please contact us at the email address above so that we can handle it.
+
+7. Policy Updates
+
+We may update this policy due to changes in features, processing methods, or legal
+requirements. Material changes will be prominently notified in the software, the installer,
+or the website. Users can view and save the current version in the installation directory.

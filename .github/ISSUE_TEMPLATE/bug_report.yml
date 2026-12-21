@@ -1,0 +1,87 @@
+name: 问题反馈
+description: 报告下载失败、程序异常或其它 Bug
+title: "[Bug] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请尽量完整地填写下面的信息。
+
+        **重要：请勿上传授权码、机器码、Cookie、订单号、手机号等个人敏感信息。** 日志请先脱敏。
+        提交前可先查看 [常见问题](https://github.com/wen18a-sys/video-downloader/blob/master/docs/faq.md)。
+
+  - type: input
+    id: app-version
+    attributes:
+      label: 程序版本
+      description: 可在程序的关于/更新处查看
+      placeholder: "v3.6.11"
+    validations:
+      required: true
+
+  - type: input
+    id: windows-version
+    attributes:
+      label: Windows 版本
+      placeholder: "Windows 11 24H2，64 位"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: method
+    attributes:
+      label: 下载方式
+      options:
+        - 浏览器扩展发送
+        - 手动粘贴链接
+        - 磁力 / BT
+        - 网盘分享
+        - 其它 / 不确定
+    validations:
+      required: true
+
+  - type: input
+    id: site
+    attributes:
+      label: 相关网站
+      placeholder: "例如 YouTube、哔哩哔哩；如有必要可附上视频链接"
+    validations:
+      required: false
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 操作步骤
+      description: 请按顺序描述如何复现这个问题
+      placeholder: |
+        1. 打开……
+        2. 点击……
+        3. 出现……
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果 / 实际结果
+      placeholder: "期望：……；实际：……"
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 相关日志（已脱敏）
+      description: 请去掉授权码、Cookie、机器码和私人参数
+      render: text
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 隐私确认
+      options:
+        - label: 我确认内容中没有授权码、机器码、Cookie、订单信息或其它个人敏感信息
+          required: true

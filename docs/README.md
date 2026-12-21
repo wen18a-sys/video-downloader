@@ -1,0 +1,22 @@
+# 文档中心
+
+清夜视频下载助手（DownVid）的用户文档。
+
+| 文档 | 内容 |
+|---|---|
+| [快速开始](quick-start.md) | 系统要求、安装、首次启动、两种下载方式、更新与卸载 |
+| [浏览器扩展](browser-extension.md) | Chrome / Edge 加载、固定、更新与排查 |
+| [常见问题](faq.md) | 登录、画质、声音、下载速度、代理、授权与隐私 |
+| [隐私政策](PRIVACY_POLICY.txt) | 隐私政策（中文）· [English](PRIVACY_POLICY_en.txt) |
+| [第三方组件与许可](third-party-notices.md) | 随包第三方组件、许可证和源码入口 |
+| [更新日志](../CHANGELOG.md) | 各版本的主要新增与修复 |
+| [安全策略](../SECURITY.md) | 如何私下报告安全问题 |
+| [支持与反馈](../SUPPORT.md) | 遇到问题时该去哪里、需要提供什么 |
+| [贡献指南](../CONTRIBUTING.md) | 文档修正与 Issue 规范 |
+
+相关链接：
+
+- 项目主页（README）：[../README.md](../README.md)
+- 官网：<https://downvid.cn>
+- 下载页：<https://downvid.cn/download>
+- 全部版本：[GitHub Releases](https://github.com/wen18a-sys/video-downloader/releases)

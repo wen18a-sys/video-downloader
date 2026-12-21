@@ -1,0 +1,75 @@
+清夜视频下载助手 v3.6.11 - 第三方软件声明
+========================================
+
+本产品会独立调用或随安装包分发以下第三方软件。各组件版权归其作者所有，
+并分别受其许可证约束；本产品的软件许可协议不替代这些开源许可证。
+本文件为面向中文用户的说明和索引。第三方许可证正文保留其发布者提供的官方原文；
+如另行提供中文翻译，翻译仅供理解，发生歧义时以相应许可证官方原文为准。
+
+1. Python 3.12.9 运行时（python312.dll、python3.dll、base_library.zip 及扩展模块）
+   项目：https://www.python.org/
+   许可证：Python Software Foundation License。
+   随包的是程序内嵌的 CPython 运行时，不含完整的 Python 安装包或安装器。
+
+2. china-operator-ip 中国运营商 IP 地址库
+   项目：https://github.com/gaoyifan/china-operator-ip
+   版权：Copyright (c) 2017 Yifan Gao
+   许可证：MIT。预生成 CIDR 列表由项目的 ip-lists 分支每日更新。
+
+3. ip2region 数据库及 Python 查询代码
+   项目：https://github.com/lionsoul2014/ip2region
+   许可证：Apache License 2.0。
+
+4. pystray 0.19.5
+   项目：https://github.com/moses-palmer/pystray
+   许可证：GNU Lesser General Public License v3.0。
+   随包放在 tools\python-packages，保留发布包中的许可证元数据。
+
+5. Pillow 12.3.0
+   项目：https://python-pillow.org/
+   许可证：HPND License。
+   随包放在 tools\python-packages，保留发布包中的许可证元数据。
+
+6. QuickJS 2024-01-13（DownVid JS 运行时 downvid_js.exe）
+   项目：https://bellard.org/quickjs/
+   许可证：MIT。自编译后内嵌于 tools\native_js\downvid_js.exe，执行部分站点下载所需的
+   JS 签名脚本。引擎源码随仓库归档，安装包内不含源码。
+
+7. meriyah 6.1.4
+   项目：https://github.com/meriyah/meriyah
+   许可证：ISC。随包分发，用于解析签名脚本所需的 JavaScript 源码。
+   版本固定，构建时校验完整性。
+
+8. astring 1.9.0
+   项目：https://github.com/davidbonnet/astring
+   许可证：MIT。生成器实现已内置（保留原作者版权声明），
+   用于把上一条解析出的语法树重新生成代码。
+
+9. libtorrent 2.1.1（磁力链接下载）
+   项目：https://github.com/arvidn/libtorrent
+   许可证：BSD 3-Clause。磁力任务按需导入该组件，组件缺失时磁力下载不可用，
+   其他下载方式不受影响。
+
+10. Microsoft Visual C++ 运行库（MSVCP140.dll、VCRUNTIME140.dll、VCRUNTIME140_1.dll、ucrtbase.dll）
+    项目：https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist
+    版权：Microsoft Corporation。按 Microsoft 可再发行组件条款随包分发，
+    供内嵌运行时加载。
+
+11. 其他随包 Python 依赖
+    PySocks、six、brotli、curl_cffi 等以 wheel 或单文件形式随包，版本、声明的许可证
+    和随包许可证文件见 licenses\PYTHON_WHEELS.csv 与 licenses\python-wheels。
+
+12. Node.js 22.23.4 运行时与随包 npm 依赖（YouTube poToken 铸造，tools\node_pot）
+    项目：https://nodejs.org/
+    许可证：MIT（Node.js 官方 LICENSE，含 node.exe 内置第三方组件声明）。
+    随包 Node.js 运行时执行 mint_pot.js 铸造 YouTube poToken；npm 依赖 30 个包：
+    jsdom 31.3.0、bgutils-js 4.0.3 等（MIT / ISC / BSD-2-Clause / BSD-3-Clause /
+    Apache-2.0 / BlueOak-1.0.0）。版本、声明许可证与许可证原文见 licenses\node_pot\
+    （LICENSE-node.txt、PACKAGES.csv 及各包目录；两个包缺许可证文件，已补上游原文）。
+
+许可证正文保存在安装目录的 licenses 文件夹。Python 离线依赖的版本、声明许可证
+和随包许可证文件见 licenses\PYTHON_WHEELS.csv。
+
+DRM组件声明：
+- 本发行版不包含 pywidevine，也不提供 DRM 解密、许可证密钥提取或受保护内容解密组件。
+- 用户仍应遵守内容版权、平台服务条款和所在地法律法规。
