@@ -80,7 +80,7 @@ The browser extension sends the page you are viewing to the desktop app in one c
 
 Supported on **Google Chrome** and **Microsoft Edge**. Install it separately in each browser; do not load the same copy twice in both browsers at once.
 
-> English | [简体中文](browser-extension.md)
+> English | [Chinese](browser-extension.md)
 
 ## Load the extension
 

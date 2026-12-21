@@ -64,7 +64,7 @@
 
 This file records user-visible changes in GitHub releases. Installers for each version are available on [Releases](https://github.com/wen18a-sys/video-downloader/releases).
 
-> English | [简体中文](CHANGELOG.md)
+> English | [Chinese](CHANGELOG.md)
 
 ## v3.6.11 — 2026-12-21
 

@@ -39,7 +39,7 @@
 
 # Security Policy
 
-> English | [简体中文](SECURITY.md)
+> English | [Chinese](SECURITY.md)
 
 ## Supported versions
 

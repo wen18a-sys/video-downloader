@@ -29,16 +29,16 @@
 
 # Documentation
 
-User documentation for DownVid (清夜视频下载助手).
+User documentation for DownVid.
 
-> English | [简体中文](README.md)
+> English | [Chinese](README.md)
 
 | Document | Contents |
 |---|---|
 | [Quick start](quick-start.md#english) | Requirements, installation, first launch, both download methods, updating and uninstall |
 | [Browser extension](browser-extension.md#english) | Loading, pinning, updating and troubleshooting on Chrome / Edge |
 | [FAQ](faq.md#english) | Sign-in, quality, audio, speed, proxy, licensing and privacy |
-| Privacy policy: [English](PRIVACY_POLICY_en.txt) · [简体中文](PRIVACY_POLICY.txt) | How the software handles data |
+| Privacy policy: [English](PRIVACY_POLICY_en.txt) · [Chinese](PRIVACY_POLICY.txt) | How the software handles data |
 | [Third-party components](third-party-notices.md#english) | Bundled components, licenses and source links |
 | [Changelog](../CHANGELOG.md#english) | Main additions and fixes by release |
 | [Security policy](../SECURITY.md#english) | How to report security issues privately |

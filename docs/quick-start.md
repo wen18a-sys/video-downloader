@@ -137,7 +137,7 @@ Windows 10：打开“设置 → 应用 → 应用和功能”，找到并卸载
 
 This page explains how to install DownVid and complete your first download. See the [FAQ](faq.md#english) for more questions.
 
-> English | [简体中文](quick-start.md)
+> English | [Chinese](quick-start.md)
 
 ## System requirements
 
@@ -253,7 +253,7 @@ After the extension files are updated, also click the Reload button on the exten
 
 ## Uninstall
 
-Windows 11: open Settings → Apps → Installed apps, find "清夜视频下载助手" and select Uninstall.
+Windows 11: open Settings → Apps → Installed apps, find DownVid and select Uninstall.
 Windows 10: open Settings → Apps → Apps & features, find and uninstall it.
 
 To only disable the browser side, turn off or remove the extension at `chrome://extensions` or `edge://extensions`.

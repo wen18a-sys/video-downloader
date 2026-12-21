@@ -41,7 +41,7 @@
 
 # Third-party components and licenses
 
-> English | [简体中文](third-party-notices.md)
+> English | [Chinese](third-party-notices.md)
 
 DownVid calls or bundles a number of third-party programs. Each component is copyrighted by its authors and governed by its own license; the DownVid license does not replace those open-source licenses.
 

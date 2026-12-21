@@ -43,9 +43,9 @@
 
 # Contributing
 
-> English | [简体中文](CONTRIBUTING.md)
+> English | [Chinese](CONTRIBUTING.md)
 
-Thank you for helping improve DownVid (清夜视频下载助手)!
+Thank you for helping improve DownVid!
 
 ## What this repository is for
 

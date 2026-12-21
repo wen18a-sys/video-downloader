@@ -117,7 +117,7 @@ Windows 10 / Windows 11（64 位）。更旧的系统没有经过测试，不保
 
 # FAQ
 
-> English | [简体中文](faq.md)
+> English | [Chinese](faq.md)
 
 ## Installation and running
 

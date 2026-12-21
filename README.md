@@ -133,7 +133,7 @@ Copyright © 2026 清夜无眠。保留所有权利。
 
 <img src="docs/assets/icon.png" width="96" height="96" alt="DownVid icon">
 
-# DownVid · 清夜视频下载助手
+# DownVid
 
 **A simple, reliable Windows video downloader.**
 
@@ -142,7 +142,7 @@ Copyright © 2026 清夜无眠。保留所有权利。
 [![Website](https://img.shields.io/badge/website-downvid.cn-16a34a?style=flat-square&logo=googlechrome&logoColor=white)](https://downvid.cn)
 [![License](https://img.shields.io/badge/license-Custom%20shared%20software-6b7280?style=flat-square)](LICENSE_en.txt)
 
-[English](README.md#english) | [简体中文](README.md) · [Website](https://downvid.cn) · [Download](https://downvid.cn/download) · [Changelog](CHANGELOG.md#english) · [Documentation](docs/README.md#english)
+[English](README.md#english) | [Chinese](README.md) · [Website](https://downvid.cn) · [Download](https://downvid.cn/download) · [Changelog](CHANGELOG.md#english) · [Documentation](docs/README.md#english)
 
 </div>
 
@@ -216,7 +216,7 @@ See [Quick start](docs/quick-start.md#english) for details.
 | [Quick start](docs/quick-start.md#english) | Installation, first launch, both download methods, uninstall |
 | [Browser extension](docs/browser-extension.md#english) | Chrome / Edge loading, updating and troubleshooting |
 | [FAQ](docs/faq.md#english) | Sign-in, quality, audio, speed, proxy, updates, licensing |
-| Privacy | [中文](docs/PRIVACY_POLICY.txt) · [English](docs/PRIVACY_POLICY_en.txt) |
+| Privacy | [Chinese](docs/PRIVACY_POLICY.txt) · [English](docs/PRIVACY_POLICY_en.txt) |
 | [Third-party components](docs/third-party-notices.md#english) | Bundled third-party components, licenses and source links |
 | [Changelog](CHANGELOG.md#english) | Main additions and fixes by release |
 | [Security policy](SECURITY.md#english) | How to report security issues privately |
@@ -248,9 +248,9 @@ DownVid is not affiliated with YouTube, Bilibili, Douyin, Kuaishou or any other 
 
 ## License
 
-Copyright © 2026 清夜无眠. All rights reserved.
+Copyright © 2026 Qingye Wumian. All rights reserved.
 
-- Software license: [English](LICENSE_en.txt) · [简体中文](LICENSE.txt)
+- Software license: [English](LICENSE_en.txt) · [Chinese](LICENSE.txt)
 - Third-party notices: [docs/third-party-notices.md#english](docs/third-party-notices.md#english)
 - Complete third-party license bundle: <https://downvid.cn/static/licenses.zip>
 

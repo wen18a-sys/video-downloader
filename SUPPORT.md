@@ -44,7 +44,7 @@
 
 # Support
 
-> English | [简体中文](SUPPORT.md)
+> English | [Chinese](SUPPORT.md)
 
 ## Read the docs first
 
