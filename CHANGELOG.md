@@ -4,6 +4,12 @@
 
 本文件记录 GitHub 发布版本的用户可见变更；每个版本的安装包见 [Releases](https://github.com/wen18a-sys/video-downloader/releases)。
 
+## v3.6.13 — 2026-12-22
+
+- 优化提示信息显示，日常使用更清爽。
+- 优化直播出错时的提示文案。
+- 提升整体使用体验。
+
 ## v3.6.12 — 2026-12-22
 
 - 修复抖音部分视频无法选择最高清晰度的问题。
@@ -71,6 +77,12 @@
 This file records user-visible changes in GitHub releases. Installers for each version are available on [Releases](https://github.com/wen18a-sys/video-downloader/releases).
 
 > English | [Chinese](CHANGELOG.md)
+
+## v3.6.13 — 2026-12-22
+
+- Improved how on-screen messages appear for a cleaner everyday experience.
+- Improved the error messages shown for live-stream issues.
+- General experience improvements.
 
 ## v3.6.12 — 2026-12-22
 

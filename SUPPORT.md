@@ -18,7 +18,7 @@
 
 请提供以下信息，方便快速定位：
 
-1. 程序版本（例如 `v3.6.12`，可在程序关于/更新处查看）
+1. 程序版本（例如 `v3.6.13`，可在程序关于/更新处查看）
 2. Windows 版本（如 Windows 11 24H2，64 位）
 3. 目标网站和视频/页面链接（可只给站点名，若链接含隐私信息请先去掉参数）
 4. 操作步骤与期望结果、实际结果
@@ -61,7 +61,7 @@ Open an issue at [Issues](https://github.com/wen18a-sys/video-downloader/issues)
 
 Please include:
 
-1. App version (for example `v3.6.12`, shown in the about/update section)
+1. App version (for example `v3.6.13`, shown in the about/update section)
 2. Windows version (for example Windows 11 24H2, 64-bit)
 3. Target site and page/video link (a site name is enough if the link contains private parameters)
 4. Steps, expected result and actual result
