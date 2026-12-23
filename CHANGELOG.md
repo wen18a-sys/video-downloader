@@ -60,13 +60,6 @@
 - 改进 YouTube SABR / UMP 流式下载，支持高清（含 4K / 8K）下载。
 - 随包携带 Node.js 运行时，用于在 SABR 会话中生成 poToken。
 
-## v3.2.1 — 2026-08-12
-
-- 修复文件命名逻辑（标题优先，避免使用 CDN 数字文件名）。
-- 恢复新片场播放器清单的最高画质下载。
-- 更新检查改为版本号比较，不再提示降级。
-- 文档排版调整。
-
 ## v3.2.0 — 2026-08-11
 
 - 新增客户端自动更新检查。
@@ -145,13 +138,6 @@ This file records user-visible changes in GitHub releases. Installers for each v
 
 - Improved YouTube SABR / UMP streaming downloads, supporting high resolutions including 4K / 8K.
 - Bundled a Node.js runtime for poToken minting in SABR sessions.
-
-## v3.2.1 — 2026-08-12
-
-- Fixed the file naming logic (prefer the title; avoid numeric CDN file names).
-- Restored the highest-quality download from the Xinpianchang player manifest.
-- Update check now compares version numbers and no longer suggests downgrades.
-- Documentation formatting changes.
 
 ## v3.2.0 — 2026-08-11
 
