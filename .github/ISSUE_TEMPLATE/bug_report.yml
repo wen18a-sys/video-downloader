@@ -16,7 +16,7 @@ body:
     attributes:
       label: 程序版本
       description: 可在程序的关于/更新处查看
-      placeholder: "v3.6.14"
+      placeholder: "v3.6.15"
     validations:
       required: true
 
