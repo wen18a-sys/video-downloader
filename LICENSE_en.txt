@@ -1,4 +1,4 @@
-DownVid v3.6.13 - Software License
+DownVid v3.6.14 - Software License
 
 Copyright (C) 2026 Qingye Wumian
 
