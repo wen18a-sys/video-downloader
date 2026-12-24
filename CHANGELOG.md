@@ -4,6 +4,12 @@
 
 本文件记录 GitHub 发布版本的用户可见变更；每个版本的安装包见 [Releases](https://github.com/wen18a-sys/video-downloader/releases)。
 
+## v3.6.16 — 2026-12-24
+
+- 修复 YouTube 视频解析与下载失败的问题。
+- 优化 YouTube 连续下载的启动速度。
+- 优化日志显示，减少无关信息。
+
 ## v3.6.15 — 2026-12-23
 
 - 修复 YouTube 视频下载失败的问题。
@@ -82,6 +88,12 @@
 This file records user-visible changes in GitHub releases. Installers for each version are available on [Releases](https://github.com/wen18a-sys/video-downloader/releases).
 
 > English | [Chinese](CHANGELOG.md)
+
+## v3.6.16 — 2026-12-24
+
+- Fixed YouTube video parsing and download failures.
+- Improved startup speed for consecutive YouTube downloads.
+- Improved log display by removing irrelevant details.
 
 ## v3.6.15 — 2026-12-23
 
