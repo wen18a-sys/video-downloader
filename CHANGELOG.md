@@ -4,6 +4,12 @@
 
 本文件记录 GitHub 发布版本的用户可见变更；每个版本的安装包见 [Releases](https://github.com/wen18a-sys/video-downloader/releases)。
 
+## v3.7.1 — 2026-12-28
+
+- 优化界面显示与后台通信的稳定性。
+- 新增联动 API 接口，支持下载完成后自动填入视频编辑软件。
+- 优化部分组件的更新与加载流程。
+
 ## v3.6.16 — 2026-12-24
 
 - 修复 YouTube 视频解析与下载失败的问题。
@@ -89,6 +95,12 @@ This file records user-visible changes in GitHub releases. Installers for each v
 
 > English | [Chinese](CHANGELOG.md)
 
+## v3.7.1 — 2026-12-28
+
+- Improved the stability of UI display and background communication.
+- Added an integration API for automatically importing completed downloads into video editing software.
+- Improved the update and loading process for some components.
+
 ## v3.6.16 — 2026-12-24
 
 - Fixed YouTube video parsing and download failures.
@@ -163,4 +175,3 @@ This file records user-visible changes in GitHub releases. Installers for each v
 ---
 
 For older release information (if any), see [All releases](https://github.com/wen18a-sys/video-downloader/releases).
-
