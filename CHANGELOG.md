@@ -4,6 +4,12 @@
 
 本文件记录 GitHub 发布版本的用户可见变更；每个版本的安装包见 [Releases](https://github.com/wen18a-sys/video-downloader/releases)。
 
+## v3.7.2 — 2026-12-31
+
+- 修复保存位置设置未生效的问题，下载文件会按设置目录保存。
+- 优化 Hugging Face 国内镜像与 GitHub 源码归档的下载流程。
+- 更新浏览器扩展与随包用户手册。
+
 ## v3.7.1 — 2026-12-29
 
 - 优化界面显示与后台通信的稳定性。
@@ -94,6 +100,12 @@
 This file records user-visible changes in GitHub releases. Installers for each version are available on [Releases](https://github.com/wen18a-sys/video-downloader/releases).
 
 > English | [Chinese](CHANGELOG.md)
+
+## v3.7.2 — 2026-12-31
+
+- Fixed the issue where the configured download location could be ignored; downloads now save to the selected folder.
+- Improved download handling for the Hugging Face mirror and GitHub source archives.
+- Updated the browser extension and bundled user manuals.
 
 ## v3.7.1 — 2026-12-29
 
