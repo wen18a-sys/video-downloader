@@ -4,13 +4,6 @@
 
 本文件记录 GitHub 发布版本的用户可见变更；每个版本的安装包见 [Releases](https://github.com/wen18a-sys/video-downloader/releases)。
 
-## v3.7.3 — 2027-01-01
-
-- 远端站点插件新增本机授权绑定：首次启动联网校验授权与服务器时间，运行密钥自动签发与续期。
-- 6 个核心插件文件随安装包提供，启动更快。
-- 试用期内支持应用内升级及标准插件、浏览器扩展、配方热更；网盘等付费扩展仍仅限付费授权。
-- 修复部分网络环境下 BT 监听端口分配异常。
-
 ## v3.7.2 — 2026-12-31
 
 - 修复保存位置设置未生效的问题，下载文件会按设置目录保存。
@@ -107,13 +100,6 @@
 This file records user-visible changes in GitHub releases. Installers for each version are available on [Releases](https://github.com/wen18a-sys/video-downloader/releases).
 
 > English | [Chinese](CHANGELOG.md)
-
-## v3.7.3 — 2027-01-01
-
-- Remote site plugins are now bound to the licensed machine: authorization and server time are checked at startup, and the runtime key is issued and renewed automatically.
-- Six core plugin files are bundled with the installer for faster startup.
-- Trial users can now update the app in place and receive updates for standard plugins, the browser extension and site recipes; paid-only extended features remain restricted to paid licenses.
-- Fixed BT listening port allocation failures on some networks.
 
 ## v3.7.2 — 2026-12-31
 
