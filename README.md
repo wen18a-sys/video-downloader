@@ -167,10 +167,9 @@ See [Quick start](docs/quick-start.md#english) for details.
 
 ### v3.7.4 — 2027-01-01
 
-- 修复 3.7.3 远端插件加载失败的问题，抖音、B站、快手、YouTube 插件恢复命中。
-- 热更包现在携带 6 个 outer 基线文件，热更后不再删除站点插件。
-- 远端插件机器绑定与 rkey 自动签发、续期保持生效。
-- 修复部分环境下 BT 监听端口分配异常。
+- 修复部分环境下站点插件加载异常的问题。
+- 优化组件热更流程，避免热更后插件丢失。
+- 修复部分网络环境下 BT 端口分配异常。
 
 ### v3.7.1 — 2026-12-29
 
@@ -202,10 +201,9 @@ See [Quick start](docs/quick-start.md#english) for details.
 
 ### v3.7.4 — 2027-01-01
 
-- Fixed the remote-plugin loading failure in 3.7.3; Douyin, Bilibili, Kuaishou and YouTube plugins match again.
-- Hot-update packages now include the six outer baseline files, so updates no longer delete site plugins.
-- Machine binding and automatic rkey issuance/renewal remain in effect for remote plugins.
-- Fixed BT listening port allocation failures on some networks.
+- Fixed site plugin loading issues in some environments.
+- Improved the component hot-update flow to prevent plugins from being removed after updates.
+- Fixed BT port allocation issues in some network environments.
 
 ### v3.7.1 — 2026-12-29
 
