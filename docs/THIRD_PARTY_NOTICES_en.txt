@@ -1,4 +1,4 @@
-DownVid v3.7.2 - Third-Party Software Notices
+DownVid v3.7.4 - Third-Party Software Notices
 =============================================
 
 This product calls or distributes the following third-party software, either standalone or

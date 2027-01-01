@@ -4,6 +4,13 @@
 
 本文件记录 GitHub 发布版本的用户可见变更；每个版本的安装包见 [Releases](https://github.com/wen18a-sys/video-downloader/releases)。
 
+## v3.7.4 — 2027-01-01
+
+- 修复 3.7.3 远端插件加载失败的问题，抖音、B站、快手、YouTube 插件恢复命中。
+- 热更包现在携带 6 个 outer 基线文件，热更后不再删除站点插件。
+- 远端插件机器绑定与 rkey 自动签发、续期保持生效。
+- 修复部分环境下 BT 监听端口分配异常。
+
 ## v3.7.2 — 2026-12-31
 
 - 修复保存位置设置未生效的问题，下载文件会按设置目录保存。
@@ -100,6 +107,13 @@
 This file records user-visible changes in GitHub releases. Installers for each version are available on [Releases](https://github.com/wen18a-sys/video-downloader/releases).
 
 > English | [Chinese](CHANGELOG.md)
+
+## v3.7.4 — 2027-01-01
+
+- Fixed the remote-plugin loading failure in 3.7.3; Douyin, Bilibili, Kuaishou and YouTube plugins match again.
+- Hot-update packages now include the six outer baseline files, so updates no longer delete site plugins.
+- Machine binding and automatic rkey issuance/renewal remain in effect for remote plugins.
+- Fixed BT listening port allocation failures on some networks.
 
 ## v3.7.2 — 2026-12-31
 
