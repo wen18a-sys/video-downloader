@@ -4,6 +4,10 @@
 
 本文件记录 GitHub 发布版本的用户可见变更；每个版本的安装包见 [Releases](https://github.com/wen18a-sys/video-downloader/releases)。
 
+## v3.7.5 — 2027-01-02
+
+- 优化组件更新检查，组件已是最新时不再重复下载。
+
 ## v3.7.4 — 2027-01-01
 
 - 修复部分环境下站点插件加载异常的问题。
@@ -106,6 +110,10 @@
 This file records user-visible changes in GitHub releases. Installers for each version are available on [Releases](https://github.com/wen18a-sys/video-downloader/releases).
 
 > English | [Chinese](CHANGELOG.md)
+
+## v3.7.5 — 2027-01-02
+
+- Improved component update checks so components are no longer downloaded again when already up to date.
 
 ## v3.7.4 — 2027-01-01
 

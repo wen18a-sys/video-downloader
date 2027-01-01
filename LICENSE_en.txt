@@ -1,4 +1,4 @@
-DownVid v3.7.4 - Software License
+DownVid v3.7.5 - Software License
 
 Copyright (C) 2026 Qingye Wumian
 
