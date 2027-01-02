@@ -32,24 +32,22 @@ Besides web videos and live streams, it also supports common files such as EXE /
 ## 功能亮点
 
 - **100+ 平台**：支持 YouTube、哔哩哔哩、抖音、快手、优酷等 100+ 视频与影视平台。抖音 / 快手的手机端分享链接也可粘贴到桌面软件下载。
-- **浏览器扩展一键发送**：读取当前页面地址、当前站点 Cookies 和页面解析所需信息，经本机 `127.0.0.1` 交给桌面程序，无需手动复制粘贴。
-- **清晰度自选**：解析完成后从可用格式里选择清晰度；高画质（如 4K / 8K）取决于平台、账号权限与网络环境。
+- **浏览器扩展一键发送**：在浏览器中一键将当前页面发送到桌面程序。
+- **清晰度自选**：下载前可自行选择清晰度；高画质（如 4K / 8K）是否可用取决于平台、账号权限和网络环境。
 - **直播录制**：支持直播内容录制（是否可用取决于平台与直播源）。
 - **不止视频**：普通文件下载、BT / 磁力下载、百度网盘 / 夸克网盘 / 迅雷网盘分享页登录下载。
-- **内置运行环境**：安装包自带下载与音视频合并所需的运行库和工具，无需另装 Python 或 FFmpeg。
-- **稳定下载**：断点续传、自动合并音视频，并支持 SOCKS5 / HTTP / HTTPS 代理。
-- **登录态自动传递**：从扩展发送任务时自动携带当前站点 Cookies，登录后才能访问的内容可直接解析下载。
+- **稳定下载**：下载中断后可继续，自动合并音视频，需要时可使用代理下载。
+- **登录状态自动带上**：登录后才能查看的内容，也可以直接下载。
 
 ## Highlights
 
 - **100+ sites** — YouTube, Bilibili, Douyin, Kuaishou, Youku and more. Mobile share links from Douyin / Kuaishou can also be pasted into the desktop app.
-- **One-click browser extension** — sends the page URL, site cookies and parsing information over the local loopback interface (`127.0.0.1`) to the desktop app.
-- **Choose your quality** — pick from the formats available for the video. High resolutions such as 4K / 8K depend on the platform, account and network.
+- **One-click browser extension** — send the current page from your browser to the desktop app in one click.
+- **Choose your quality** — pick the quality you want before downloading. High resolutions such as 4K / 8K depend on the platform, account and network.
 - **Live recording** — record live streams where supported by the platform.
 - **More than video** — ordinary file downloads, BT / magnet downloads, and Baidu / Quark / Xunlei Netdisk share pages.
-- **Everything included** — required runtimes and tools for downloading and merging media are bundled; no separate Python or FFmpeg installation is needed.
-- **Reliable transfers** — resumable downloads, automatic audio/video merging, and SOCKS5 / HTTP / HTTPS proxy support.
-- **Login passed automatically** — when a task is sent from the extension, the site cookies are handed to the local desktop app for the download.
+- **Reliable downloads** — continue interrupted downloads, automatically combine audio and video, and download through a proxy when needed.
+- **Sign-in remembered automatically** — content that is only available after signing in can also be downloaded.
 
 ## 下载
 
