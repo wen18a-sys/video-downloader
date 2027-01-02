@@ -55,6 +55,7 @@ Besides web videos and live streams, it also supports common files such as EXE /
 
 | 渠道 | 链接 |
 |---|---|
+| **直接下载 v3.7.5 安装包** | [DownVid_Setup_v3.7.5.exe](https://github.com/wen18a-sys/video-downloader/releases/download/v3.7.5/DownVid_Setup_v3.7.5.exe) |
 | **GitHub Releases** | [最新版本](https://github.com/wen18a-sys/video-downloader/releases/latest) · [全部 Release](https://github.com/wen18a-sys/video-downloader/releases) |
 | 官网下载页 | <https://downvid.cn/download> |
 | 官网首页 | <https://downvid.cn> |
@@ -65,6 +66,7 @@ Besides web videos and live streams, it also supports common files such as EXE /
 
 | Source | Link |
 |---|---|
+| **Download v3.7.5 installer** | [DownVid_Setup_v3.7.5.exe](https://github.com/wen18a-sys/video-downloader/releases/download/v3.7.5/DownVid_Setup_v3.7.5.exe) |
 | **GitHub Releases** | [Latest release](https://github.com/wen18a-sys/video-downloader/releases/latest) · [All releases](https://github.com/wen18a-sys/video-downloader/releases) |
 | Official download page | <https://downvid.cn/download> |
 | Website | <https://downvid.cn> |
